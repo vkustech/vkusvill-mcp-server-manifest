@@ -44,4 +44,5 @@
    * Фикс бага с доступным количеством в *vkusvill_products_search* и *vkusvill_product_details*
    * Поддержка спецификации MCP 2026-07-28 (актуальная)
    * Создание в личном кабинете раздела редактирования доступов https://vkusvill.ru/personal/settings/oauth/
+   * Переименование тула Любимого Продукта в *vkusvill_get_loved_product*
  
